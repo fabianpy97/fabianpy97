@@ -1,4 +1,4 @@
-Hi, I'm Fabian. I run [Aveno Digital](https://avenodigital.com), a small software studio in Münster, Germany.
+Hi, I'm Fabian. I run [Aveno Digital](https://avenodigital.com), a small software studio in Hamburg, Germany.
 
 I build web applications, interfaces between existing systems and internal tools for mid-sized businesses. Client work is private, so most of what I do is not visible on this profile.
 
